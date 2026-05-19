@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ChromaDB data
+backend/chroma_db/
+chroma_db/
+
+# Environment variables
+.env
+*.env
+backend/.env
+frontend/.env
+
+# Large files
+*.mp4
+*.avi
+*.mov
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

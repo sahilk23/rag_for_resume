@@ -1,0 +1,32 @@
+# Core Dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+
+# Vector Database
+chromadb
+
+# Embeddings and ML
+transformers
+sentence-transformers
+torch
+
+# LLM Integration
+
+groq
+# Text Processing
+python-docx
+pypdf2
+PyYAML
+
+# Optional but recommended for better performance
+numpy
+scikit-learn
+
+# For re-ranking (cross-encoder)
+# Already included in sentence-transformers
+
+# Logging and utilities
+colorlog
